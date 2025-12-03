@@ -1,0 +1,32 @@
+# Unreal Engine standard ignores
+Package/
+Binaries/
+Intermediate/
+DerivedDataCache/
+Saved/
+.vs/
+.idea/
+*.sln
+*.user
+*.pdb
+*.exe
+*.ucas
+*.utoc
+*.pak
+
+# Packaged builds
+Package/
+*.pak
+*.ucas
+*.utoc
+###################################
+# JetBrains Rider Generated Files #
+###################################
+# Cache Directory
+.idea
+
+# Solution and Project Files
+*.sln
+*.csproj
+*.sln.DotSettings
+*.sln.DotSettings.user

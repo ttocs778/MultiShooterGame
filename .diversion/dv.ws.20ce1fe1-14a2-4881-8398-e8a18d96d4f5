@@ -1,0 +1,14 @@
+{
+  "WorkspaceID": "dv.ws.20ce1fe1-14a2-4881-8398-e8a18d96d4f5",
+  "RepoID": "dv.repo.5a46e481-96b2-4c8e-a8e8-3ae29fb8a0ad",
+  "Path": "D:\\Unreal Projects\\Multi-ruit",
+  "AccountID": "Google_117220870734224819589",
+  "BranchID": "dv.branch.1",
+  "BranchName": "main",
+  "CommitID": "dv.commit.3",
+  "Paused": false,
+  "ShouldDownload": false,
+  "RepoName": "Multi-ruit",
+  "ReadOnly": false,
+  "DigestMethod": "sha1"
+}
